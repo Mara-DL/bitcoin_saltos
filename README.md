@@ -23,7 +23,7 @@ pip install -r requirements.txt
 python simulacion_bitcoin.py
 ```
 
-La primera ejecución descarga los datos (varios cientos de MB en archivos `.zip`, que no se versionan).
+La primera ejecución descarga los datos (cientos de MB en archivos `.zip`, que no se versionan).
 Si existe `btc_daily_close.csv`, se usa directamente y no se vuelve a descargar.
 
 Nota: la simulación fija la semilla (`np.random.seed(2026)`), de modo que, con los mismos datos, cada ejecución reproduce las mismas trayectorias y cifras de pronóstico.
