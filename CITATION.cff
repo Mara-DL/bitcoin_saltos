@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code and data for A Unified Jump-Diffusion Framework for High-Frequency Financial Data"
+type: software
+authors:
+  - family-names: "Domínguez Limas"
+    given-names: "Mara"
+    affiliation: "Universidad Autónoma de Chiapas"
+  - family-names: "García Gómez"
+    given-names: "Yofre Hernán"
+    affiliation: "Universidad Autónoma de Chiapas"
+version: "1.0"
+date-released: "2026-12-09"
+repository-code: "https://github.com/Mara-DL/bitcoin_saltos"
+license: MIT
